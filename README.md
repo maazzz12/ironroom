@@ -6,6 +6,12 @@
 
 ![Incident view](screenshots/v2-01-incident.png)
 
+## Team
+
+Built as a team project at a hackathon by [amulyapenki](https://github.com/amulyapenki), [sreehithaponnapati-arch](https://github.com/sreehithaponnapati-arch) and [maazzz12](https://github.com/maazzz12).
+
+This is a fork of the team's original repository, [amulyapenki/CyberIncidentResponse](https://github.com/amulyapenki/CyberIncidentResponse). This branch has the IRONROOM version. The team's later version, WINDX, is on the [main branch](https://github.com/amulyapenki/CyberIncidentResponse/tree/main).
+
 ---
 
 ## 1. Quick start (5 minutes)
